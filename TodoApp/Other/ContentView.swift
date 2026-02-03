@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  TodoApp
-//
-//  Created by Galina on 30.01.2026.
-//
-
 import SwiftUI
 
 struct ContentView: View {
