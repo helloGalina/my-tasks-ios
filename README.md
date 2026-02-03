@@ -17,25 +17,25 @@
 - Асинхронная загрузка и сохранение (данные не теряются при перезапуске)
 
 ## Скриншоты
-![Главный экран](screenshots/main-screen.png)  
-<img src="screenshots/main-screen.png" width="400" alt="Главный экран">
+### Главный экран
+<img src="screenshots/main-screen.png" width="400" alt="Главный экран со списком задач">
 
-![Добавление новой задачи](screenshots/add-task.png)  
-<img src="screenshots/add-task.png" width="400" alt="Добавление новой задачи">
+### Добавление новой задачи
+<img src="screenshots/add-task.png" width="400" alt="Экран создания задачи">
 
-![Контекстное меню](screenshots/context-menu.png)  
+### Контекстное меню (долгое нажатие)
 <img src="screenshots/context-menu.png" width="400" alt="Контекстное меню">
 
-![Меню сортировки и фильтра](screenshots/sort-filter-menu.png)  
+### Меню сортировки и фильтра (три точки)
 <img src="screenshots/sort-filter-menu.png" width="400" alt="Меню сортировки и фильтра">
 
-![Поиск — нет задач](screenshots/search-empty.png)  
+### Поиск — нет результатов (заглушка)
 <img src="screenshots/search-empty.png" width="400" alt="Поиск — нет задач">
 
-![Поиск — найденные задачи](screenshots/search-done.png)  
-<img src="screenshots/search-done.png" width="400" alt="Поиск — done">
+### Поиск — найденные задачи
+<img src="screenshots/search-done.png" width="400" alt="Поиск — найденные задачи">
 
-![Редактирование задачи](screenshots/edit-task.png)  
+### Редактирование задачи
 <img src="screenshots/edit-task.png" width="400" alt="Редактирование задачи">
 
 ## Технологии
